@@ -1,0 +1,10 @@
+# Generated files - do not commit
+__pycache__/
+*.pyc
+*.tar.gz
+
+# Generated task results (created by worker agent)
+tasks/*/result.md
+tasks/*/review.md
+tasks/*/done.md
+tasks/*/blocked.md
